@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10th Grade ELA Standards-Based Portfolio</title>
+    <style>
+        :root {
+            --primary: #1e293b;
+            --secondary: #3b82f6;
+            --accent: #f59e0b;
+            --success: #10b981;
+            --bg: #f1f5f9;
+            --white: #ffffff;
+        }
+        body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--primary); margin: 0; padding: 20px; line-height: 1.5; }
+        .container { max-width: 1100px; margin: 0 auto; }
+        
+        header { background: var(--primary); color: white; padding: 50px 20px; border-radius: 16px; text-align: center; margin-bottom: 40px; }
+        .domain-badge { background: var(--accent); color: var(--primary); padding: 5px 15px; border-radius: 20px; font-weight: bold; font-size: 0.8rem; text-transform: uppercase; }
+        
+        .standard-card { background: var(--white); border-radius: 16px; padding: 35px; margin-bottom: 50px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border: 1px solid #e2e8f0; }
+        h2 { font-size: 1.8rem; margin: 10px 0; color: var(--primary); }
+        .big-idea { color: #64748b; font-style: italic; margin-bottom: 25px; display: block; }
+
+        .assignment-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-bottom: 30px; }
+        .option-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; position: relative; transition: 0.3s; }
+        .option-box:hover { border-color: var(--secondary); background: #f0f7ff; }
+        .option-num { position: absolute; top: -10px; left: 15px; background: var(--secondary); color: white; padding: 2px 10px; border-radius: 10px; font-size: 0.75rem; font-weight: bold; }
+        
+        h4 { margin-top: 5px; color: var(--secondary); }
+        .directions-list { padding-left: 20px; font-size: 0.9rem; margin: 10px 0; }
+        .directions-list li { margin-bottom: 8px; }
+        .level-up { font-size: 0.8rem; color: #059669; font-weight: 600; border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; display: block; }
+
+        textarea { width: 100%; height: 200px; border: 2px solid #e2e8f0; border-radius: 12px; padding: 15px; font-family: inherit; margin-bottom: 25px; box-sizing: border-box; }
+        textarea:focus { outline: none; border-color: var(--secondary); box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1); }
+
+        /* RUBRIC TABLE */
+        .rubric-table { width: 100%; border-collapse: separate; border-spacing: 5px; margin-top: 20px; }
+        .rubric-table th { background: #f1f5f9; padding: 15px; border-radius: 8px; font-size: 0.9rem; }
+        .rubric-cell { background: #fff; border: 2px solid #e2e8f0; border-radius: 8px; padding: 15px; vertical-align: top; cursor: pointer; transition: 0.2s; width: 25%; }
+        .rubric-cell:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .rubric-cell strong { display: block; font-size: 1.1rem; margin-bottom: 5px; }
+        .rubric-cell p { font-size: 0.8rem; margin: 0; color: #475569; }
+
+        .selected { background: var(--secondary) !important; color: white !important; border-color: var(--secondary) !important; }
+        .selected p { color: #dbeafe !important; }
+
+        .sticky-footer { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 25px; border-radius: 20px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 10px 30px rgba(0,0,0,0.4); margin-top: 40px; }
+        .grade-display { text-align: right; }
+        .grade-number { font-size: 2.5rem; font-weight: 800; color: var(--accent); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>10th Grade Mastery Portfolio</h1>
+        <p>A digital archive of your growth, skills, and academic identity.</p>
+    </header>
+
+    <section class="standard-card">
+        <span class="domain-badge">Practices (P)</span>
+        <h2>10.P.EICCI</h2>
+        <span class="big-idea">Big Idea: Engagement & Intention for Comprehension & Composition</span>
+        
+        <div class="assignment-grid">
+            <div class="option-box">
+                <span class="option-num">Option 1</span>
+                <h4>The Strategy Log</h4>
+                <ul class="directions-list">
+                    <li>Choose a text that feels "above your level."</li>
+                    <li>List 3 specific places you felt confused.</li>
+                    <li>Describe the exact "fix-up" strategy you used to solve that confusion.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Explain WHY that specific strategy worked for this specific text.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 2</span>
+                <h4>Goal-Setting Memo</h4>
+                <ul class="directions-list">
+                    <li>Before writing an essay, identify one specific skill you want to improve (e.g., transitions).</li>
+                    <li>Write the essay.</li>
+                    <li>Submit a memo explaining how you intentionally practiced that skill.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Compare this piece to an old one to show tangible growth.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 3</span>
+                <h4>Personal Reading Identity</h4>
+                <ul class="directions-list">
+                    <li>Describe your current "identity" as a reader.</li>
+                    <li>Identify one barrier to your reading success.</li>
+                    <li>Propose a 3-step plan to change your approach to academic texts.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Connect your personal interests to your academic goals.</span>
+            </div>
+        </div>
+
+        <textarea placeholder="Submit your work for 10.P.EICCI here..."></textarea>
+
+        <table class="rubric-table" data-std="p1">
+            <tr>
+                <th onclick="grade(this, 100, 'p1')" class="rubric-cell">
+                    <strong>Level 4 (100)</strong>
+                    <p>Evidence: Student shows deep metacognition; makes unique connections between their process and the final product.</p>
+                </th>
+                <th onclick="grade(this, 85, 'p1')" class="rubric-cell">
+                    <strong>Level 3 (85)</strong>
+                    <p>Evidence: Student clearly identifies strategies and intent; goals are logical and work is complete.</p>
+                </th>
+                <th onclick="grade(this, 75, 'p1')" class="rubric-cell">
+                    <strong>Level 2 (75)</strong>
+                    <p>Evidence: Student identifies a strategy but the explanation is shallow or lacks specific examples.</p>
+                </th>
+                <th onclick="grade(this, 60, 'p1')" class="rubric-cell">
+                    <strong>Level 1 (60)</strong>
+                    <p>Evidence: Response is incomplete; no clear intention or reflection is present.</p>
+                </th>
+            </tr>
+        </table>
+    </section>
+
+    <section class="standard-card">
+        <span class="domain-badge">Practices (P)</span>
+        <h2>10.P.STII</h2>
+        <span class="big-idea">Big Idea: Situating Texts</span>
+        
+        <div class="assignment-grid">
+            <div class="option-box">
+                <span class="option-num">Option 1</span>
+                <h4>The Historical Mirror</h4>
+                <ul class="directions-list">
+                    <li>Choose a historical speech or letter.</li>
+                    <li>Research one major event happening when it was written.</li>
+                    <li>Explain how that event "propelled" the author to write it.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Find a quote that directly proves the historical influence.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 2</span>
+                <h4>Audience Reconstruction</h4>
+                <ul class="directions-list">
+                    <li>Take a modern news article.</li>
+                    <li>Identify the "Target Audience."</li>
+                    <li>Explain how the author's word choice (diction) would change if the audience was 50 years older.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Actually rewrite a paragraph to show the shift.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 3</span>
+                <h4>The Purpose Debate</h4>
+                <ul class="directions-list">
+                    <li>Find a text with a "hidden" purpose.</li>
+                    <li>Explain the difference between what the text *seems* to be doing vs. what the author actually wants.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Identify the author's bias and how it shapes the text.</span>
+            </div>
+        </div>
+
+        <textarea placeholder="Submit your work for 10.P.STII here..."></textarea>
+
+        <table class="rubric-table" data-std="p2">
+            <tr>
+                <th onclick="grade(this, 100, 'p2')" class="rubric-cell">
+                    <strong>Level 4 (100)</strong>
+                    <p>Evidence: Demonstrates a multilayered understanding of context; synthesizes authorial bias with historical facts.</p>
+                </th>
+                <th onclick="grade(this, 85, 'p2')" class="rubric-cell">
+                    <strong>Level 3 (85)</strong>
+                    <p>Evidence: Accurately identifies author, audience, and purpose with clear evidence from the text.</p>
+                </th>
+                <th onclick="grade(this, 75, 'p2')" class="rubric-cell">
+                    <strong>Level 2 (75)</strong>
+                    <p>Evidence: Identifies the rhetorical situation but lacks specific textual support.</p>
+                </th>
+                <th onclick="grade(this, 60, 'p2')" class="rubric-cell">
+                    <strong>Level 1 (60)</strong>
+                    <p>Evidence: Misidentifies the audience or purpose of the text.</p>
+                </th>
+            </tr>
+        </table>
+    </section>
+
+    <section class="standard-card">
+        <span class="domain-badge">Language (L)</span>
+        <h2>10.L.GCI</h2>
+        <span class="big-idea">Big Idea: Grammar Conventions</span>
+        
+        <div class="assignment-grid">
+            <div class="option-box">
+                <span class="option-num">Option 1</span>
+                <h4>The Syntax Architect</h4>
+                <ul class="directions-list">
+                    <li>Write 3 sentences about any topic.</li>
+                    <li>Sentence 1 must use a semicolon. Sentence 2 must use a dash for emphasis. Sentence 3 must use an appositive phrase.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Explain how these marks changed the "rhythm" of your writing.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 2</span>
+                <h4>Active vs. Passive Audit</h4>
+                <ul class="directions-list">
+                    <li>Find a paragraph of your own writing.</li>
+                    <li>Highlight every "to be" verb (is, was, were).</li>
+                    <li>Rewrite the paragraph using only strong, active verbs.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Use a "verb of consequence" to create a specific mood.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 3</span>
+                <h4>The Parallelism Challenge</h4>
+                <ul class="directions-list">
+                    <li>Write a persuasive speech snippet (4-5 sentences).</li>
+                    <li>Every sentence must use parallel structure.</li>
+                    <li>Explain why parallelism makes speech more memorable.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Mirror the style of a famous orator (like JFK or MLK).</span>
+            </div>
+        </div>
+
+        <textarea placeholder="Submit your work for 10.L.GCI here..."></textarea>
+
+        <table class="rubric-table" data-std="l1">
+            <tr>
+                <th onclick="grade(this, 100, 'l1')" class="rubric-cell">
+                    <strong>Level 4 (100)</strong>
+                    <p>Evidence: Uses complex grammar stylistically; zero errors; demonstrates "rhetorical grammar" (using grammar to influence the reader).</p>
+                </th>
+                <th onclick="grade(this, 85, 'l1')" class="rubric-cell">
+                    <strong>Level 3 (85)</strong>
+                    <p>Evidence: Standard English conventions are followed accurately; successfully uses targeted grammar structures.</p>
+                </th>
+                <th onclick="grade(this, 75, 'l1')" class="rubric-cell">
+                    <strong>Level 2 (75)</strong>
+                    <p>Evidence: Some errors in conventions that occasionally distract the reader; attempt at complex grammar is partially successful.</p>
+                </th>
+                <th onclick="grade(this, 60, 'l1')" class="rubric-cell">
+                    <strong>Level 1 (60)</strong>
+                    <p>Evidence: Frequent errors impede meaning; conventions are significantly below grade level.</p>
+                </th>
+            </tr>
+        </table>
+    </section>
+
+    <section class="standard-card">
+        <span class="domain-badge">Language (L)</span>
+        <h2>10.L.VII</h2>
+        <span class="big-idea">Big Idea: Vocabulary</span>
+        
+        <div class="assignment-grid">
+            <div class="option-box">
+                <span class="option-num">Option 1</span>
+                <h4>Etymology Deep-Dive</h4>
+                <ul class="directions-list">
+                    <li>Find a "Tier 2" word (complex academic word).</li>
+                    <li>Break down its root, prefix, and suffix.</li>
+                    <li>Create 3 "cousin" words from the same root and use them in a story.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Find the word's history (etymology) and how its meaning has changed.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 2</span>
+                <h4>Context Clue Creation</h4>
+                <ul class="directions-list">
+                    <li>Choose 5 difficult words.</li>
+                    <li>Write an original paragraph where you use all 5.</li>
+                    <li>You must provide a "built-in" context clue for each so a reader can guess the meaning.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Use different *types* of context clues (synonym, antonym, example).</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 3</span>
+                <h4>Shades of Meaning</h4>
+                <ul class="directions-list">
+                    <li>Choose a simple word (e.g., "sad").</li>
+                    <li>Find 5 synonyms with different "intensities."</li>
+                    <li>Write a paragraph showing why "melancholy" is different than "depressed."</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Use nuance to describe a complex emotion or situation.</span>
+            </div>
+        </div>
+
+        <textarea placeholder="Submit your work for 10.L.VII here..."></textarea>
+
+        <table class="rubric-table" data-std="l2">
+            <tr>
+                <th onclick="grade(this, 100, 'l2')" class="rubric-cell">
+                    <strong>Level 4 (100)</strong>
+                    <p>Evidence: Shows sophisticated word analysis (morphology); uses Tier 2/3 vocabulary with perfect nuance.</p>
+                </th>
+                <th onclick="grade(this, 85, 'l2')" class="rubric-cell">
+                    <strong>Level 3 (85)</strong>
+                    <p>Evidence: Accurately clarifies word meaning using context or roots; expands vocabulary within the task.</p>
+                </th>
+                <th onclick="grade(this, 75, 'l2')" class="rubric-cell">
+                    <strong>Level 2 (75)</strong>
+                    <p>Evidence: Identifies word meanings but usage in original sentences is awkward or slightly incorrect.</p>
+                </th>
+                <th onclick="grade(this, 60, 'l2')" class="rubric-cell">
+                    <strong>Level 1 (60)</strong>
+                    <p>Evidence: Misinterprets word meanings; unable to use context clues or roots effectively.</p>
+                </th>
+            </tr>
+        </table>
+    </section>
+
+    <section class="standard-card">
+        <span class="domain-badge">Texts (T)</span>
+        <h2>10.T.CI</h2>
+        <span class="big-idea">Big Idea: Context</span>
+        
+        <div class="assignment-grid">
+            <div class="option-box">
+                <span class="option-num">Option 1</span>
+                <h4>The "Values" Investigation</h4>
+                <ul class="directions-list">
+                    <li>Select a text.</li>
+                    <li>Identify 3 "Cultural Values" of the society described in the text.</li>
+                    <li>Explain how the main character struggles against these values.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Compare the values in the text to our values in 2026.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 2</span>
+                <h4>Setting as Character</h4>
+                <ul class="directions-list">
+                    <li>Describe the physical setting of a text.</li>
+                    <li>Explain how the setting acts as an "obstacle" or a "helper" for the author’s purpose.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Analyze how the setting reflects the character's internal state.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 3</span>
+                <h4>The Critical Lens</h4>
+                <ul class="directions-list">
+                    <li>Look at a text through a specific "Lens" (e.g., Economic or Social Class).</li>
+                    <li>How does money or power influence the events of the text?</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Use a formal critical theory approach (like Marxist or Feminist criticism).</span>
+            </div>
+        </div>
+
+        <textarea placeholder="Submit your work for 10.T.CI here..."></textarea>
+
+        <table class="rubric-table" data-std="t1">
+            <tr>
+                <th onclick="grade(this, 100, 't1')" class="rubric-cell">
+                    <strong>Level 4 (100)</strong>
+                    <p>Evidence: Deeply analyzes the influence of contextual factors; connects text to broader global or historical themes.</p>
+                </th>
+                <th onclick="grade(this, 85, 't1')" class="rubric-cell">
+                    <strong>Level 3 (85)</strong>
+                    <p>Evidence: Investigates relationships between author/audience; explains how context influences the text.</p>
+                </th>
+                <th onclick="grade(this, 75, 't1')" class="rubric-cell">
+                    <strong>Level 2 (75)</strong>
+                    <p>Evidence: Identifies the setting or author but doesn't connect it to the text's deeper meaning.</p>
+                </th>
+                <th onclick="grade(this, 60, 't1')" class="rubric-cell">
+                    <strong>Level 1 (60)</strong>
+                    <p>Evidence: Fails to recognize contextual influence; summary only.</p>
+                </th>
+            </tr>
+        </table>
+    </section>
+
+    <section class="standard-card">
+        <span class="domain-badge">Texts (T)</span>
+        <h2>10.T.SSII</h2>
+        <span class="big-idea">Big Idea: Structure & Style</span>
+        
+        <div class="assignment-grid">
+            <div class="option-box">
+                <span class="option-num">Option 1</span>
+                <h4>The Style Mimic</h4>
+                <ul class="directions-list">
+                    <li>Identify a unique stylistic choice an author makes (e.g., short, choppy sentences).</li>
+                    <li>Write a paragraph about your morning using that exact same style.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Use a specific rhetorical device (like anaphora) in your mimicry.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 2</span>
+                <h4>Organizational Re-Mix</h4>
+                <ul class="directions-list">
+                    <li>Take a text with a clear structure (like Cause/Effect).</li>
+                    <li>Re-outline the same information using a different structure (like Problem/Solution).</li>
+                    <li>Explain why the original was better.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Map out the "tension arc" of the original text.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 3</span>
+                <h4>Style Analysis</h4>
+                <ul class="directions-list">
+                    <li>Find three "Style Choices" (tone, mood, imagery).</li>
+                    <li>Explain how these choices work together to create a specific feeling for the reader.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Use the term "Juxtaposition" or "Paradox" in your analysis.</span>
+            </div>
+        </div>
+
+        <textarea placeholder="Submit your work for 10.T.SSII here..."></textarea>
+
+        <table class="rubric-table" data-std="t2">
+            <tr>
+                <th onclick="grade(this, 100, 't2')" class="rubric-cell">
+                    <strong>Level 4 (100)</strong>
+                    <p>Evidence: Expertly analyzes how structure shapes ideas; style mimicry is indistinguishable from the mentor text.</p>
+                </th>
+                <th onclick="grade(this, 85, 't2')" class="rubric-cell">
+                    <strong>Level 3 (85)</strong>
+                    <p>Evidence: Correctly identifies organizational structures; uses style choices effectively to shape information.</p>
+                </th>
+                <th onclick="grade(this, 75, 't2')" class="rubric-cell">
+                    <strong>Level 2 (75)</strong>
+                    <p>Evidence: Identifies the structure (e.g., "it is chronological") but doesn't explain the effect of that choice.</p>
+                </th>
+                <th onclick="grade(this, 60, 't2')" class="rubric-cell">
+                    <strong>Level 1 (60)</strong>
+                    <p>Evidence: Work lacks a clear structure; style choices are random or confusing.</p>
+                </th>
+            </tr>
+        </table>
+    </section>
+
+    <section class="standard-card">
+        <span class="domain-badge">Texts (T)</span>
+        <h2>10.T.RAIV</h2>
+        <span class="big-idea">Big Idea: Research & Analysis</span>
+        
+        <div class="assignment-grid">
+            <div class="option-box">
+                <span class="option-num">Option 1</span>
+                <h4>The Source Confrontation</h4>
+                <ul class="directions-list">
+                    <li>Find two sources on the same topic that DISAGREE.</li>
+                    <li>Create a chart comparing their claims and their evidence.</li>
+                    <li>State which one is more convincing and why.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Identify a "Logical Fallacy" in the weaker argument.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 2</span>
+                <h4>The Digital Curator</h4>
+                <ul class="directions-list">
+                    <li>Select a topic.</li>
+                    <li>Find 3 different types of media (a video, a tweet, a scholarly article).</li>
+                    <li>Explain the strengths and weaknesses of each media type for that topic.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Evaluate the "Authority" of each source using the CRAAP test.</span>
+            </div>
+            <div class="option-box">
+                <span class="option-num">Option 3</span>
+                <h4>Synthesis Challenge</h4>
+                <ul class="directions-list">
+                    <li>Read 3 short texts on a single topic.</li>
+                    <li>Write one paragraph that combines (synthesizes) an idea from all three into a new conclusion.</li>
+                </ul>
+                <span class="level-up">🚀 Aim for 4: Use "Citation" properly for all three sources.</span>
+            </div>
+        </div>
+
+        <textarea placeholder="Submit your work for 10.T.RAIV here..."></textarea>
+
+        <table class="rubric-table" data-std="t4">
+            <tr>
+                <th onclick="grade(this, 100, 't4')" class="rubric-cell">
+                    <strong>Level 4 (100)</strong>
+                    <p>Evidence: Curation of texts is sophisticated; analysis shows deep critical thinking and synthesis of disparate ideas.</p>
+                </th>
+                <th onclick="grade(this, 85, 't4')" class="rubric-cell">
+                    <strong>Level 3 (85)</strong>
+                    <p>Evidence: Uses and discusses multiple texts; engages in grade-level analysis and curation.</p>
+                </th>
+                <th onclick="grade(this, 75, 't4')" class="rubric-cell">
+                    <strong>Level 2 (75)</strong>
+                    <p>Evidence: Summarizes texts but does not analyze the relationship between them; research is surface-level.</p>
+                </th>
+                <th onclick="grade(this, 60, 't4')" class="rubric-cell">
+                    <strong>Level 1 (60)</strong>
+                    <p>Evidence: Uses only one source; fails to analyze or curate information effectively.</p>
+                </th>
+            </tr>
+        </table>
+    </section>
+
+    <div class="sticky-footer">
+        <div>
+            <strong>PORTFOLIO STATUS</strong><br>
+            <span id="status-text">Click rubrics to calculate grade...</span>
+        </div>
+        <div class="grade-display">
+            <strong>SUMMATIVE GRADE</strong><br>
+            <span class="grade-number" id="final-grade">--%</span>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    const totalStandards = 7; // Adjust based on how many you want to track
+    const scores = {};
+
+    function grade(element, score, stdId) {
+        // Handle UI: Remove "selected" from siblings
+        const row = element.closest('tr');
+        row.querySelectorAll('.rubric-cell').forEach(cell => cell.classList.remove('selected'));
+        
+        // Add "selected" to clicked
+        element.classList.add('selected');
+
+        // Store score
+        scores[stdId] = score;
+
+        // Calculate Average
+        const scoreArray = Object.values(scores);
+        const average = Math.round(scoreArray.reduce((a, b) => a + b, 0) / scoreArray.length);
+
+        // Update Footer
+        document.getElementById('final-grade').innerText = average + "%";
+        document.getElementById('status-text').innerText = `Standards Assessed: ${scoreArray.length} / ${totalStandards}`;
+    }
+</script>
+
+</body>
+</html>
